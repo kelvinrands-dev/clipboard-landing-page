@@ -1,0 +1,1 @@
+/*when i coded this project... i didnt know js yet. but now i do and currently learning git too... not bad*/
