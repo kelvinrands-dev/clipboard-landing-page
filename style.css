@@ -75,26 +75,59 @@ html,body{
     display: flex;
     flex-direction: column;
     gap:1rem;
+
 }
 
-.download-one{
+.button{
+    display:inline-flex;
+    text-align:center;
+    align-items: center;
+    justify-content: center;
     color:white;
-    background: hsl(171, 66%, 44%);
     border-bottom: 0.25rem solid hsl(171, 66%, 14%);
     box-shadow: 0 0 0.9rem hsla(171, 66%, 44%, 0.5);
-    padding:1rem 5.5rem;
+    padding:1.5rem;
     border-radius:2rem;
     font-weight: bold;
+    transition:0.3s;
+    box-sizing: border-box;
+    width: 20rem;
+    height:3rem;
 }
 
-.download-two{
-    color:white;
+#download-ios{
+    background: hsl(171, 66%, 44%);
+}
+
+#download-ios:hover{
+    box-shadow: 0 0 2rem hsla(171, 66%, 44%, 0.5);
+    width: 20rem;
+    height:4rem;
+    cursor: pointer;
+    background:white;
+    color:hsla(171, 66%, 44%, 0.5);
+    transition:0.3s;
+}
+
+#download-mac{
     background: hsl(233, 100%, 69%);
-    border-bottom: 0.25rem solid hsl(233, 44%, 12%);
-    box-shadow: 0 0 0.9rem hsla(233, 100%, 69%, 0.5);
-    padding:1rem 5.5rem;
-    border-radius:2rem;
-    font-weight: bold;
+    box-shadow: 0 0 2rem hsla(233, 100%, 69%, 0.5);
+}
+
+#download-mac:hover{
+    box-shadow: 0 0 2rem hsla(233, 100%, 69%, 0.5);
+    width: 20rem;
+    height:4rem;
+    cursor: pointer;
+    background:white;
+    color:hsla(233, 100%, 69%, 0.5);
+    transition:0.3s;
+}
+
+#download-ios:active, #download-mac:active{
+    color:white;
+    background:black;
+    transition: 0.1s;
 }
 
 .computer-img{
