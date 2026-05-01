@@ -1,0 +1,357 @@
+@font-face{
+    font-family: "BaiJamjuree";
+    src: url("Bai_Jamjuree/BaiJamjuree-Regular.ttf") format("truetype");
+    font-weight:400;
+    font-style:normal;
+}
+@font-face{
+    font-family: "BaiJamjuree";
+    src: url("Bai_Jamjuree/BaiJamjuree-Medium.ttf") format("truetype");
+    font-weight:500;
+    font-style:normal;
+}
+@font-face{
+    font-family: "BaiJamjuree";
+    src: url("Bai_Jamjuree/BaiJamjuree-Bold.ttf") format("truetype");
+    font-weight:700;
+    font-style:normal;
+}
+
+html,body{
+    font-family: "BaiJamjuree", sans-serif;
+    margin: 0; padding: 0; box-sizing: border-box;
+}
+
+.container{
+    width:100%;
+    height:auto;
+    display:flex;
+    flex-direction: column;
+    gap:5rem;
+    justify-content: center;
+    align-items: center;
+    padding: 6rem 1.5rem 0 1.5rem;
+    box-sizing: border-box;
+    overflow: hidden;
+    background-image: url("images/bg-header-mobile.png");
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-size: contain;
+}
+
+.section-one{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align:center;
+    gap:2rem;
+}
+
+.brand-logo{
+    width:8rem;
+}
+
+.section-text{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:1rem;
+    text-align:center;
+}
+
+.head-text{
+    font-size: 2rem;
+    font-weight: bold;
+    color:rgb(26, 26, 26);
+}
+
+.sub-text{
+    width:20rem;
+    color:hsl(207, 10%, 18%);
+}
+
+.download{
+    display: flex;
+    flex-direction: column;
+    gap:1rem;
+}
+
+.download-one{
+    color:white;
+    background: hsl(171, 66%, 44%);
+    border-bottom: 0.25rem solid hsl(171, 66%, 14%);
+    box-shadow: 0 0 0.9rem hsla(171, 66%, 44%, 0.5);
+    padding:1rem 5.5rem;
+    border-radius:2rem;
+    font-weight: bold;
+}
+
+.download-two{
+    color:white;
+    background: hsl(233, 100%, 69%);
+    border-bottom: 0.25rem solid hsl(233, 44%, 12%);
+    box-shadow: 0 0 0.9rem hsla(233, 100%, 69%, 0.5);
+    padding:1rem 5.5rem;
+    border-radius:2rem;
+    font-weight: bold;
+}
+
+.computer-img{
+    width:20rem;
+}
+
+.section-two-edit{
+    display: flex;
+    flex-direction: column;
+    gap:2rem;
+}
+
+.section-two-text{
+    display: flex;
+    flex-direction: column;
+    text-align:center;
+    align-items:center;
+    gap:0.5rem;
+}
+
+.quick-search{
+    font-size: 1.5rem;
+    font-weight: 500;
+    color:rgb(26, 26, 26);
+
+}
+
+.easily-search{
+    width:20rem;
+    color:hsl(207, 10%, 18%);
+}
+
+.computer-two-img{
+    width:20rem;
+}
+
+.section-three-edit{
+    display: flex;
+    flex-direction: column;
+    gap:2rem;
+    align-items: center;
+}
+
+.section-three-text{
+    display: flex;
+    flex-direction: column;
+    text-align:center;
+    align-items:center;
+    gap:0.5rem;
+}
+
+.section-four{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    gap:3rem;
+}
+
+.footer{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding:3rem;
+    gap:2rem;
+    background: hsl(0, 0%, 86%);
+    width:100vw;
+}
+
+.footer-x{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap:2rem;
+}
+
+.brand-logo-footer{
+    width:4rem;
+}
+
+.footer-one{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    gap:2rem;
+}
+
+.footer-icons{
+    display: flex;
+    gap:2rem;
+}
+
+/*MEDIA QUERIES*/
+
+@media (min-width:768px){
+    .container{
+        background-image: url("images/bg-header-desktop.png");
+        background-size: auto;
+        gap:7rem;
+    }
+
+    .sub-text{
+        width:35rem;
+    }
+
+    .download{
+        flex-direction: row;
+    }
+
+    .download-one{
+        padding:1rem 5rem;
+    }
+
+    .download-two{
+        padding:1rem 5rem;
+    }
+
+    /*.section-one{
+        
+    }*/
+
+    /*.section-two-edit{
+        flex-direction: row;
+        gap:3rem;
+        width:125%;
+        justify-content: space-between;
+        
+    }
+
+    #media-edit-one{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .section-two-text{
+        text-align: left;
+        align-items: flex-start;
+    }
+
+    .computer-img{
+        width:30rem;
+    }*/
+
+    .section-two-edit{
+        align-items: center;
+    }
+
+    .computer-img{
+        width:30rem;
+    }
+
+    .easily-search{
+        width:25rem;
+    }
+
+    .computer-two-img{
+        width:35rem;
+    }
+
+}
+
+
+
+
+/*MEDIA QUERIES-2*/
+
+@media (min-width:1024px){
+    
+    .section-two-edit{
+        flex-direction: row;
+        
+        width:100vw;
+    }
+
+    #media-edit-two{
+        gap:4rem;
+    }
+
+    #media-edit-one{
+        flex-direction: column;
+        gap:4rem;
+    }
+
+    .section-two-text{
+        text-align: left;
+        align-items: flex-start;
+    }
+
+    
+    .section-four{
+        flex-direction: row;
+    }
+
+    .footer{
+        flex-direction: row;
+        justify-content: space-around;
+    }
+
+    .footer-x{
+        flex-direction: row;
+        gap:4rem;
+        align-items: flex-start;
+    }
+
+    .footer-one{
+        flex-direction: column;
+        text-align: left;
+        align-items: flex-start;
+        gap:1rem;
+    }
+}
+
+
+
+/*MEDIA QUERIES - 3*/
+
+@media (min-width: 1280px){
+
+    .container{
+        gap: 8rem;
+    }
+    
+    .section-two-edit{
+        /*border: 1px solid black;*/
+        gap: 5rem;
+        align-items: flex-start;
+    }
+
+    .section-two-text{
+        align-self: flex-start;
+    }
+
+    .computer-img{
+        width:40rem;
+    }
+
+    .computer-two-img{
+        width:50em;
+    }
+
+    .section-three-edit{
+        flex-direction: row;
+    }
+
+    #media-edit-three{
+        width: 18rem;
+    }
+
+    #media-edit-four{
+        gap:4rem;
+    }
+
+    .footer{
+        padding:2rem;
+    }
+
+}
